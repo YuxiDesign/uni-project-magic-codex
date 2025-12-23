@@ -1,103 +1,127 @@
+
 import Image from "next/image";
+import Divider from './components/Divider';
+import CatalogueGrid from "./components/CatalogueGrid";
+import PromoCard from "./components/PromoCard";
+
 
 export default function Home() {
-  return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.js
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+  return (
+    <>
+      {/* background hero image */}
+      <section className="relative w-full min-h-screen overflow-hidden">
+
+        <img src="/images/hero_snape.jpg" alt="Professor Snape in his potion study" className=" absolute inset-0 w-full h-full object-cover object-center [mask-image:linear-gradient(to_bottom,black_70%,transparent_100%)]" />
+
+        {/* text box */}
+        <div className=" absolute w-full top-[60%] -translate-y-1/2 z-10 grid grid-cols-5 md:grid-cols-12 " >
+          <div className=" col-start-2 col-span-3 md:col-start-7 md:col-span-3 drop-shadow-[0_0_6px_#47D5A3]  border border-[#47D5A3] p-5 text-[#47D5A3] font-rosarivo max-w-xs mx-auto leading-relaxed  "  >
+            <p className="text-sm mb-10 tracking-wide">01.</p>
+            <p className="text-[15px] leading-snug">  You’ve entered my dungeon.<br />Tread carefully. </p>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+
+        <div className="absolute inset-0 bg-black/10" />
+      </section>
+
+      {/* Snape Quote */}
+      <section className="w-full flex items-center justify-center text-center py-16 md:py-2 px-8 bg-transparent">
+        <p className=" font-cinzel text-[#47D5A3] leading-snug text-3xl md:text-4xl lg:text-5xl max-w-5xl mx-auto drop-shadow-[0_0_4px_#47D5A3]  " >
+          “ There will be no <br className="hidden sm:block" />
+          foolish wand-waving or silly <br className="hidden md:block" />
+          incantations in this class.”
+        </p>
+      </section>
+
+      <Divider />
+
+      {/* Snape Introduction */}
+      <section className="w-full px-8 md:px-12 py-8 md:py-16">
+        <div className="mx-auto max-w-7xl grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center">
+
+          {/* Portrait */}
+          <div className="md:col-span-6 flex justify-center md:justify-start self-center">
+            <Image src="/images/snape_profile.png" alt="Professor Severus Snape portrait"
+              width={600}
+              height={800}
+              priority
+              className="h-auto w-full max-w-[420px] md:max-w-none drop-shadow-[0_0_3px_#47D5A3]"
+            />
+          </div>
+
+          {/* Text and Signature */}
+          <div className="md:col-span-6 text-center md:text-left self-center">
+            <div className="text-[#47D5A3] font-rosarivo leading-relaxed text-sm md:text-base space-y-4">
+              <p>I am Professor Severus Snape.</p>
+              <p>
+                Master of Potions, former Defence Against the Dark Arts instructor, and Head of Slytherin House.
+              </p>
+              <p>
+                Some have called me the Half-Blood Prince, a name born not of vanity, but of necessity.
+              </p>
+              <p>
+                My craft lies in precision, in the measured drop, the calculated word, the silence between spells.
+              </p>
+              <p>
+                Within these pages you will find my private records: experiments in potion-making,
+                explorations of the spoken art, and fragments of what others might call magic.
+              </p>
+              <p>
+                To me, it is discipline and the relentless pursuit of mastery.
+              </p>
+            </div>
+
+            <div className="mt-8 md:mt-10 flex justify-center md:justify-end">
+              <Image src="/images/signature.png" alt="S. Snape signature"
+                width={150}
+                height={60}
+                className="h-auto drop-shadow-[0_0_3px_#47D5A3]"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* potion Image Divider */}
+      <section className="relative w-full border-y mt-2 border-[#47D5A3] overflow-hidden">
+        <div className="relative w-full h-[220px] md:h-[360px] lg:h-[420px]">
+          <Image src="/images/potion_divider.jpg" alt="Potion jars divider" fill priority sizes="100vw" className="object-cover object-center" />
+        </div>
+      </section>
+
+      <CatalogueGrid />
+
+      {/* Potions and Spells */}
+      <section className="relative text-[#47D5A3]">
+
+        <div className="max-w-3xl mx-auto px-6 pb-6 pt-14 md:pt-16 text-center">
+          <p className="font-rosarivo leading-relaxed text-[17px] md:text-lg">
+            Potions and spells — one brewed, one spoken. Both demand discipline few possess and patience even fewer endure.
+            <br />
+            A potion teaches precision. A spell, control. Together, they form the foundation of true magic — quiet, deliberate, and mercilessly exact.
+          </p>
+        </div>
+
+        <div className="relative mt-8 md:mt-10">
+          <img src="/images/bg.jpg" alt="Dungeon background" className="h-[620px] md:h-[520px] w-full object-cover" />
+          <div className=" pointer-events-none absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-[#0D180F] to-transparent" />
+          <div className=" pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#0D180F] to-transparent" />
+
+          <div className="pointer-events-none md:pointer-events-auto absolute inset-0 px-6 md:px-10 flex flex-col gap-6 md:gap-8 md:grid md:grid-cols-12 md:items-start " >
+            <div className="md:col-span-6">
+              <PromoCard href="/potions" imageSrc="/images/potions_small.jpg" label="View more potions" className="pointer-events-auto" aspect="aspect-[16/10]" />
+            </div>
+
+            <div className="md:col-span-6 md:mt-14">
+              <PromoCard href="/spells" imageSrc="/images/spell_small.jpg" label="View more spells" className="pointer-events-auto" aspect="aspect-[16/10]" />
+            </div>
+
+          </div>
+        </div>
+
+      </section>
+
+    </>
   );
 }
