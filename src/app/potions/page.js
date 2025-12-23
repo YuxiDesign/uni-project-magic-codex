@@ -47,7 +47,7 @@ export default async function Potions() {
             {/* Snape Quote */}
             <section className="w-full flex items-center justify-center text-center py-16 md:py-2 px-8 bg-transparent">
                 <p className=" font-cinzel text-[#47D5A3] leading-snug text-3xl md:text-4xl lg:text-5xl max-w-5xl mx-auto drop-shadow-[0_0_4px_#47D5A3]  " >
-                    “ The art of potion-making is the<br className="hidden sm:block" />alchemy of discipline. "
+                    &quot;The art of potion-making is the<br className="hidden sm:block" />alchemy of discipline.&quot;
                 </p>
             </section>
 
